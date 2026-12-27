@@ -1,0 +1,33 @@
+{
+ "name": "붕괴: 샌프란시스코 탈출",
+ "short_name": "붕괴",
+ "description": "무너지는 샌프란시스코를 달려 베이 터널까지 탈출하세요. 설치 없이 바로 하는 3D 주행 게임.",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "landscape",
+ "background_color": "#0a0c0d",
+ "theme_color": "#0a0c0d",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
